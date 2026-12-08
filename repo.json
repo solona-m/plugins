@@ -121,7 +121,7 @@
     "Author": "Solona",
     "Name": "Cue-cumber",
     "InternalName": "PicklesPlayback",
-    "AssemblyVersion": "2612.119.0.0",
+    "AssemblyVersion": "2612.123.0.0",
     "Description": "A song queue for sync DJs. Pick songs from your DJ mod (like Pickles), filter them by name, artist, BPM or Camelot key, and queue them up: the plugin switches the Penumbra option, redraws you, and moves on when each song ends.\n\nRequires Penumbra. Type /pickles to open it.",
     "ApplicableVersion": "any",
     "Tags": [
@@ -138,11 +138,11 @@
     "TestingDalamudApiLevel": 15,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://dl.solona.info/cue-cumber/v2612.119.0.0/latest.zip",
-    "DownloadLinkTesting": "https://dl.solona.info/cue-cumber/v2612.119.0.0/latest.zip",
-    "DownloadLinkUpdate": "https://dl.solona.info/cue-cumber/v2612.119.0.0/latest.zip",
+    "DownloadLinkInstall": "https://dl.solona.info/cue-cumber/v2612.123.0.0/latest.zip",
+    "DownloadLinkTesting": "https://dl.solona.info/cue-cumber/v2612.123.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://dl.solona.info/cue-cumber/v2612.123.0.0/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1796761243,
+    "LastUpdate": 1796763620,
     "Punchline": "Queue and auto-play songs from your sync DJ mod",
     "AcceptsFeedback": true,
     "LoadRequiredState": 0,
@@ -151,6 +151,6 @@
     "LoadPriority": 0,
     "RepoUrl": "https://github.com/solona-m/PicklesPlayback",
     "IconUrl": "https://dl.solona.info/cue-cumber/icon.png",
-    "Changelog": ""
+    "Changelog": "Cue-cumber is now in Solona's plugin repository. Same plugin as build 6; your settings stay.\n\nSwitching from the private repository: add https://dl.solona.info/repo.json under /xlsettings → Experimental → Custom Plugin Repositories, uninstall the old Cue-cumber without deleting its data, then install Cue-cumber from /xlplugins."
   }
 ]
