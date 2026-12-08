@@ -63,7 +63,7 @@ def cue_cumber():
 
 
 class ListingTests(unittest.TestCase):
-    # [AC-plugin-release-5] [EDGE-plugin-release-13]
+    # [AC-plugin-release-5] [EDGE-plugin-release-13] [EDGE-cue-cumber-main-channel-15]
     def test_every_synced_plugin_has_a_seeded_entry(self):
         entries = load_entries()
         rows = plugin_rows()
@@ -175,7 +175,7 @@ class ListingTests(unittest.TestCase):
         # With no testing release the sync drops TestingAssemblyVersion and leaves this link, the stable one.
         self.assertRegex(cue_cumber()["DownloadLinkTesting"], CUE_LINK)
 
-    # [EDGE-plugin-release-19]
+    # [EDGE-plugin-release-19] [EDGE-cue-cumber-main-channel-18]
     def test_repo_json_keeps_the_jq_format(self):
         raw = REPO_JSON.read_bytes()
         self.assertNotIn(b"\r", raw)
