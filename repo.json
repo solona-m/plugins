@@ -116,5 +116,41 @@
     "IconUrl": "https://dl.solona.info/milieu/icon.png",
     "TestingAssemblyVersion": "2611.191.0.0",
     "Changelog": "Milieu 2611.198.0.0.\n- Four new bundled scenes: Autumn, Snow, Christmas Studio and Christmas Studio 2. Click one to download it (about 43 MB each), like the others.\n- Your own images convert with slightly better quality on detailed scenes such as dense foliage. Images you already use convert once more the first time you show them after updating."
+  },
+  {
+    "Author": "Solona",
+    "Name": "Cue-cumber",
+    "InternalName": "PicklesPlayback",
+    "AssemblyVersion": "2612.119.0.0",
+    "Description": "A song queue for sync DJs. Pick songs from your DJ mod (like Pickles), filter them by name, artist, BPM or Camelot key, and queue them up: the plugin switches the Penumbra option, redraws you, and moves on when each song ends.\n\nRequires Penumbra. Type /pickles to open it.",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "dj",
+      "music",
+      "penumbra",
+      "sync",
+      "queue"
+    ],
+    "CategoryTags": [
+      "utility"
+    ],
+    "DalamudApiLevel": 15,
+    "TestingDalamudApiLevel": 15,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://dl.solona.info/cue-cumber/v2612.119.0.0/latest.zip",
+    "DownloadLinkTesting": "https://dl.solona.info/cue-cumber/v2612.119.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://dl.solona.info/cue-cumber/v2612.119.0.0/latest.zip",
+    "DownloadCount": 0,
+    "LastUpdate": 1796761243,
+    "Punchline": "Queue and auto-play songs from your sync DJ mod",
+    "AcceptsFeedback": true,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "RepoUrl": "https://github.com/solona-m/PicklesPlayback",
+    "IconUrl": "https://dl.solona.info/cue-cumber/icon.png",
+    "Changelog": ""
   }
 ]

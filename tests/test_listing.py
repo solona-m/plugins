@@ -1,5 +1,6 @@
-"""Invariants of the listing: every synced plugin has a seeded entry, Milieu's row and entry are what its release
-pipeline expects (solona-m/milieu docs/adr/0007), and repo.json stays in the format the sync's jq writes.
+"""Invariants of the listing: every synced plugin has a seeded entry, Milieu's and Cue-cumber's rows and entries are what
+their release pipelines expect (solona-m/milieu docs/adr/0007, solona-m/PicklesPlayback docs/adr/0001), and repo.json
+stays in the format the sync's jq writes.
 
 Run from the repository root:  python -m unittest discover -s tests -v
 """
@@ -18,6 +19,12 @@ MILIEU_ROW = "Milieu|solona-m/milieu|Milieu.json|milieu/|" + MILIEU_ICON
 MILIEU_LINK = re.compile(r"^https://dl\.solona\.info/milieu/(v[0-9][0-9.]{0,30}|testing-[0-9]+)/latest\.zip$")
 MILIEU_STABLE_LINK = re.compile(r"^https://dl\.solona\.info/milieu/v[0-9][0-9.]{0,30}/latest\.zip$")
 MILIEU_TESTING_LINK = re.compile(r"^https://dl\.solona\.info/milieu/testing-[0-9]+/latest\.zip$")
+
+# Cue-cumber: the repo and InternalName keep the plugin's old name (PicklesPlayback); the mirror prefix is cue-cumber/.
+CUE_ICON = "https://dl.solona.info/cue-cumber/icon.png"
+CUE_ROW = "PicklesPlayback|solona-m/PicklesPlayback|PicklesPlayback.json|cue-cumber/|" + CUE_ICON
+CUE_LINK = re.compile(r"^https://dl\.solona\.info/cue-cumber/(v[0-9][0-9.]{0,30}|testing-[0-9]+)/latest\.zip$")
+CUE_STABLE_LINK = re.compile(r"^https://dl\.solona\.info/cue-cumber/v[0-9][0-9.]{0,30}/latest\.zip$")
 
 
 def load_text():
@@ -49,12 +56,18 @@ def milieu():
     return matches[0]
 
 
+def cue_cumber():
+    matches = [e for e in load_entries() if e.get("InternalName") == "PicklesPlayback"]
+    assert len(matches) == 1, f"expected one Cue-cumber entry, found {len(matches)}"
+    return matches[0]
+
+
 class ListingTests(unittest.TestCase):
     # [AC-plugin-release-5] [EDGE-plugin-release-13]
     def test_every_synced_plugin_has_a_seeded_entry(self):
         entries = load_entries()
         rows = plugin_rows()
-        self.assertGreaterEqual(len(rows), 3)
+        self.assertGreaterEqual(len(rows), 4)
         for row in rows:
             name = row.split("|")[0]
             count = sum(1 for e in entries if e.get("InternalName") == name)
@@ -96,7 +109,7 @@ class ListingTests(unittest.TestCase):
         self.assertEqual(row.split("|")[4], MILIEU_ICON)
         self.assertEqual(milieu()["IconUrl"], MILIEU_ICON)
 
-    # [EDGE-plugin-release-14]
+    # [EDGE-plugin-release-14] [EDGE-cue-cumber-main-channel-15]
     def test_internal_names_and_prefixes_unique(self):
         names = [e.get("InternalName") for e in load_entries()]
         self.assertEqual(len(names), len(set(names)), names)
@@ -115,6 +128,52 @@ class ListingTests(unittest.TestCase):
         else:
             for key in ("DownloadLinkInstall", "DownloadLinkUpdate"):
                 self.assertRegex(e[key], MILIEU_LINK, key)
+
+    # [AC-cue-cumber-main-channel-1]
+    def test_cue_cumber_row(self):
+        self.assertIn(CUE_ROW, plugin_rows())
+
+    # [AC-cue-cumber-main-channel-1] [EDGE-cue-cumber-main-channel-15]
+    def test_cue_cumber_seed_entry(self):
+        # As for Milieu: the sync merges the manifest over this entry (InternalName excluded, it is the match key), so
+        # these are the values the manifest carries today. The row's manifest file must be the zip's root manifest.
+        e = cue_cumber()
+        expected = {
+            "Author": "Solona",
+            "Name": "Cue-cumber",
+            "InternalName": "PicklesPlayback",
+            "ApplicableVersion": "any",
+            "DalamudApiLevel": 15,
+            "TestingDalamudApiLevel": 15,
+            "IsHide": False,
+            "RepoUrl": "https://github.com/solona-m/PicklesPlayback",
+            "IconUrl": CUE_ICON,
+        }
+        for key, value in expected.items():
+            self.assertEqual(e.get(key), value, key)
+        for key in ("DownloadLinkInstall", "DownloadLinkTesting", "DownloadLinkUpdate"):
+            self.assertRegex(e.get(key, ""), CUE_LINK, key)
+        row = next(r for r in plugin_rows() if r.split("|")[0] == "PicklesPlayback")
+        self.assertEqual(row.split("|")[2], "PicklesPlayback.json")
+
+    # [AC-cue-cumber-main-channel-1]
+    def test_cue_cumber_icon_is_the_mirror_icon(self):
+        row = next(r for r in plugin_rows() if r.split("|")[0] == "PicklesPlayback")
+        self.assertEqual(row.split("|")[4], CUE_ICON)
+        self.assertEqual(cue_cumber()["IconUrl"], CUE_ICON)
+
+    # [AC-cue-cumber-main-channel-1] [EDGE-cue-cumber-main-channel-14]
+    def test_cue_cumber_listed_stable(self):
+        # Listed for everyone from the start (the owner's decision): Install and Update are a stable v<version> build.
+        e = cue_cumber()
+        self.assertIs(e["IsTestingExclusive"], False)
+        for key in ("DownloadLinkInstall", "DownloadLinkUpdate"):
+            self.assertRegex(e[key], CUE_STABLE_LINK, key)
+
+    # [EDGE-cue-cumber-main-channel-16]
+    def test_cue_cumber_testing_link_is_a_cue_cumber_link(self):
+        # With no testing release the sync drops TestingAssemblyVersion and leaves this link, the stable one.
+        self.assertRegex(cue_cumber()["DownloadLinkTesting"], CUE_LINK)
 
     # [EDGE-plugin-release-19]
     def test_repo_json_keeps_the_jq_format(self):
