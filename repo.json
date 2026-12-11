@@ -32,7 +32,7 @@
     "DownloadLinkTesting": "https://dl.solona.info/testing-629/latest.zip",
     "DownloadLinkUpdate": "https://dl.solona.info/v2612.2135.0.0/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1796991995,
+    "LastUpdate": 1797011573,
     "Punchline": "Overlays, off-slot gear and model editing for Penumbra mods",
     "AcceptsFeedback": true,
     "LoadRequiredState": 0,
@@ -69,7 +69,7 @@
     "DownloadLinkTesting": "https://dl.solona.info/camera-tools/testing-6/latest.zip",
     "DownloadLinkUpdate": "https://dl.solona.info/camera-tools/v2610.32.0.0/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1796991997,
+    "LastUpdate": 1797011574,
     "Punchline": "Lets ReShade's accumulation depth-of-field add-ons drive the GPose camera.",
     "AcceptsFeedback": false,
     "LoadRequiredState": 0,
@@ -105,7 +105,7 @@
     "DownloadLinkTesting": "https://dl.solona.info/milieu/testing-7/latest.zip",
     "DownloadLinkUpdate": "https://dl.solona.info/milieu/v2611.198.0.0/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1796991998,
+    "LastUpdate": 1797011576,
     "Punchline": "Swap the backdrop for an HDRI panorama",
     "AcceptsFeedback": true,
     "LoadRequiredState": 0,
@@ -139,10 +139,10 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadLinkInstall": "https://dl.solona.info/cue-cumber/v2612.220.0.0/latest.zip",
-    "DownloadLinkTesting": "https://dl.solona.info/cue-cumber/testing-3/latest.zip",
+    "DownloadLinkTesting": "https://dl.solona.info/cue-cumber/testing-4/latest.zip",
     "DownloadLinkUpdate": "https://dl.solona.info/cue-cumber/v2612.220.0.0/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1796991999,
+    "LastUpdate": 1797011577,
     "Punchline": "Queue and auto-play songs from your sync DJ mod",
     "AcceptsFeedback": true,
     "LoadRequiredState": 0,
@@ -152,6 +152,6 @@
     "RepoUrl": "https://github.com/solona-m/PicklesPlayback",
     "IconUrl": "https://dl.solona.info/cue-cumber/icon.png",
     "Changelog": "Cue-cumber build 13\n\n- Waveform: once the Pickles Playlist Editor has analysed a song, the main window shows its waveform in place of the\n  progress bar. The played part is drawn in the accent colour, and you click or drag it to jump, just like the bar.\n  Songs the editor hasn't analysed yet, and songs from other mods, keep the plain bar. This needs an editor version\n  that writes waveforms.",
-    "TestingAssemblyVersion": "2612.146.0.0"
+    "TestingAssemblyVersion": "2612.230.0.0"
   }
 ]
