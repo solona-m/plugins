@@ -32,7 +32,7 @@
     "DownloadLinkTesting": "https://dl.solona.info/testing-631/latest.zip",
     "DownloadLinkUpdate": "https://dl.solona.info/v2612.2169.0.0/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1797358433,
+    "LastUpdate": 1797372145,
     "Punchline": "Overlays, off-slot gear and model editing for Penumbra mods",
     "AcceptsFeedback": true,
     "LoadRequiredState": 0,
@@ -69,7 +69,7 @@
     "DownloadLinkTesting": "https://dl.solona.info/camera-tools/testing-6/latest.zip",
     "DownloadLinkUpdate": "https://dl.solona.info/camera-tools/v2610.32.0.0/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1797358434,
+    "LastUpdate": 1797372146,
     "Punchline": "Lets ReShade's accumulation depth-of-field add-ons drive the GPose camera.",
     "AcceptsFeedback": false,
     "LoadRequiredState": 0,
@@ -105,7 +105,7 @@
     "DownloadLinkTesting": "https://dl.solona.info/milieu/testing-7/latest.zip",
     "DownloadLinkUpdate": "https://dl.solona.info/milieu/v2612.213.0.0/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1797358435,
+    "LastUpdate": 1797372147,
     "Punchline": "Swap the backdrop for an HDRI panorama",
     "AcceptsFeedback": true,
     "LoadRequiredState": 0,
@@ -139,10 +139,10 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadLinkInstall": "https://dl.solona.info/cue-cumber/v2612.280.0.0/latest.zip",
-    "DownloadLinkTesting": "https://dl.solona.info/cue-cumber/testing-5/latest.zip",
+    "DownloadLinkTesting": "https://dl.solona.info/cue-cumber/testing-6/latest.zip",
     "DownloadLinkUpdate": "https://dl.solona.info/cue-cumber/v2612.280.0.0/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1797358435,
+    "LastUpdate": 1797372148,
     "Punchline": "Queue and auto-play songs from your sync DJ mod",
     "AcceptsFeedback": true,
     "LoadRequiredState": 0,
@@ -152,6 +152,6 @@
     "RepoUrl": "https://github.com/solona-m/PicklesPlayback",
     "IconUrl": "https://dl.solona.info/cue-cumber/icon.png",
     "Changelog": "Cue-cumber build 17\n\n- Headphone mode: a thin seek bar under the headphone line shows how far the preview is, with its time. Click or drag\n  it to jump in the song playing in your headphones.\n- The library no longer hides its last songs under the headphone line.\n- Double-clicking a folder in the library only opens or closes it, so a whole playlist can't be added by accident. To\n  queue every song shown in a folder, right-click it and pick Queue at end (or Queue next), or drag it into the queue.",
-    "TestingAssemblyVersion": "2612.252.0.0"
+    "TestingAssemblyVersion": "2612.290.0.0"
   }
 ]
