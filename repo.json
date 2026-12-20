@@ -32,7 +32,7 @@
     "DownloadLinkTesting": "https://dl.solona.info/testing-635/latest.zip",
     "DownloadLinkUpdate": "https://dl.solona.info/v2612.2232.0.0/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1797727988,
+    "LastUpdate": 1797731802,
     "Punchline": "Overlays, off-slot gear and model editing for Penumbra mods",
     "AcceptsFeedback": true,
     "LoadRequiredState": 0,
@@ -69,7 +69,7 @@
     "DownloadLinkTesting": "https://dl.solona.info/camera-tools/testing-6/latest.zip",
     "DownloadLinkUpdate": "https://dl.solona.info/camera-tools/v2610.32.0.0/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1797727989,
+    "LastUpdate": 1797731803,
     "Punchline": "Lets ReShade's accumulation depth-of-field add-ons drive the GPose camera.",
     "AcceptsFeedback": false,
     "LoadRequiredState": 0,
@@ -105,7 +105,7 @@
     "DownloadLinkTesting": "https://dl.solona.info/milieu/testing-7/latest.zip",
     "DownloadLinkUpdate": "https://dl.solona.info/milieu/v2612.213.0.0/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1797727990,
+    "LastUpdate": 1797731804,
     "Punchline": "Swap the backdrop for an HDRI panorama",
     "AcceptsFeedback": true,
     "LoadRequiredState": 0,
@@ -139,10 +139,10 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadLinkInstall": "https://dl.solona.info/cue-cumber/v2612.290.0.0/latest.zip",
-    "DownloadLinkTesting": "https://dl.solona.info/cue-cumber/testing-7/latest.zip",
+    "DownloadLinkTesting": "https://dl.solona.info/cue-cumber/testing-8/latest.zip",
     "DownloadLinkUpdate": "https://dl.solona.info/cue-cumber/v2612.290.0.0/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1797727991,
+    "LastUpdate": 1797731805,
     "Punchline": "Queue and auto-play songs from your sync DJ mod",
     "AcceptsFeedback": true,
     "LoadRequiredState": 0,
@@ -152,6 +152,6 @@
     "RepoUrl": "https://github.com/solona-m/PicklesPlayback",
     "IconUrl": "https://dl.solona.info/cue-cumber/icon.png",
     "Changelog": "Cue-cumber build 18\n\n- PlayerSync reconnects: PlayerSync renews its login token about every 6 hours and then reconnects, and everyone synced to you reloads your files, so a reconnect during a set cuts your song. Now, opening Cue-cumber's window while no song plays makes PlayerSync renew its token then, if it has less than 2 h 15 min left, so the reconnect comes within about 30 s, before your set, and a 2-hour set fits. Open the window at least a minute before you start. Opening it again soon after costs nothing.\n- It's on by default; untick Settings > PlayerSync reconnects to turn it off. PlayerSync has no way to ask for this, so Cue-cumber reaches into it. It's off on .NET 11 or later until it's been checked there.",
-    "TestingAssemblyVersion": "2612.297.0.0"
+    "TestingAssemblyVersion": "2612.320.0.0"
   }
 ]
