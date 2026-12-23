@@ -32,7 +32,7 @@
     "DownloadLinkTesting": "https://dl.solona.info/testing-635/latest.zip",
     "DownloadLinkUpdate": "https://dl.solona.info/v2612.2232.0.0/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1797937946,
+    "LastUpdate": 1797987556,
     "Punchline": "Overlays, off-slot gear and model editing for Penumbra mods",
     "AcceptsFeedback": true,
     "LoadRequiredState": 0,
@@ -69,7 +69,7 @@
     "DownloadLinkTesting": "https://dl.solona.info/camera-tools/testing-6/latest.zip",
     "DownloadLinkUpdate": "https://dl.solona.info/camera-tools/v2610.32.0.0/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1797937947,
+    "LastUpdate": 1797987558,
     "Punchline": "Lets ReShade's accumulation depth-of-field add-ons drive the GPose camera.",
     "AcceptsFeedback": false,
     "LoadRequiredState": 0,
@@ -105,7 +105,7 @@
     "DownloadLinkTesting": "https://dl.solona.info/milieu/testing-7/latest.zip",
     "DownloadLinkUpdate": "https://dl.solona.info/milieu/v2612.224.0.0/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1797937948,
+    "LastUpdate": 1797987559,
     "Punchline": "Swap the backdrop for an HDRI panorama",
     "AcceptsFeedback": true,
     "LoadRequiredState": 0,
@@ -139,10 +139,10 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadLinkInstall": "https://dl.solona.info/cue-cumber/v2612.338.0.0/latest.zip",
-    "DownloadLinkTesting": "https://dl.solona.info/cue-cumber/testing-8/latest.zip",
+    "DownloadLinkTesting": "https://dl.solona.info/cue-cumber/testing-9/latest.zip",
     "DownloadLinkUpdate": "https://dl.solona.info/cue-cumber/v2612.338.0.0/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1797937950,
+    "LastUpdate": 1797987560,
     "Punchline": "Queue and auto-play songs from your sync DJ mod",
     "AcceptsFeedback": true,
     "LoadRequiredState": 0,
@@ -152,6 +152,6 @@
     "RepoUrl": "https://github.com/solona-m/PicklesPlayback",
     "IconUrl": "https://dl.solona.info/cue-cumber/icon.png",
     "Changelog": "Cue-cumber build 22\n\n- DJ mod updates: a big update no longer freezes the game while it installs. The check that nothing changed since the update was downloaded now runs in the background; only the final file swap happens in the game.",
-    "TestingAssemblyVersion": "2612.320.0.0"
+    "TestingAssemblyVersion": "2612.412.0.0"
   }
 ]
