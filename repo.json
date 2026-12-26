@@ -32,7 +32,7 @@
     "DownloadLinkTesting": "https://dl.solona.info/testing-638/latest.zip",
     "DownloadLinkUpdate": "https://dl.solona.info/v2612.2232.0.0/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1798224641,
+    "LastUpdate": 1798244524,
     "Punchline": "Overlays, off-slot gear and model editing for Penumbra mods",
     "AcceptsFeedback": true,
     "LoadRequiredState": 0,
@@ -69,7 +69,7 @@
     "DownloadLinkTesting": "https://dl.solona.info/camera-tools/testing-6/latest.zip",
     "DownloadLinkUpdate": "https://dl.solona.info/camera-tools/v2612.42.0.0/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1798224641,
+    "LastUpdate": 1798244525,
     "Punchline": "Lets ReShade's accumulation depth-of-field add-ons drive the GPose camera.",
     "AcceptsFeedback": false,
     "LoadRequiredState": 0,
@@ -105,7 +105,7 @@
     "DownloadLinkTesting": "https://dl.solona.info/milieu/testing-8/latest.zip",
     "DownloadLinkUpdate": "https://dl.solona.info/milieu/v2612.230.0.0/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1798224642,
+    "LastUpdate": 1798244526,
     "Punchline": "Swap the backdrop for an HDRI panorama",
     "AcceptsFeedback": true,
     "LoadRequiredState": 0,
@@ -139,10 +139,10 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadLinkInstall": "https://dl.solona.info/cue-cumber/v2612.455.0.0/latest.zip",
-    "DownloadLinkTesting": "https://dl.solona.info/cue-cumber/testing-13/latest.zip",
+    "DownloadLinkTesting": "https://dl.solona.info/cue-cumber/testing-14/latest.zip",
     "DownloadLinkUpdate": "https://dl.solona.info/cue-cumber/v2612.455.0.0/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1798224643,
+    "LastUpdate": 1798244527,
     "Punchline": "Queue and auto-play songs from your sync DJ mod",
     "AcceptsFeedback": true,
     "LoadRequiredState": 0,
@@ -152,6 +152,6 @@
     "RepoUrl": "https://github.com/solona-m/PicklesPlayback",
     "IconUrl": "https://dl.solona.info/cue-cumber/icon.png",
     "Changelog": "Cue-cumber build 29\n\nSilent songs\n- Sometimes, when the song changed, a DJ's own song and dance effects stopped on their screen while the audience still had both. When that happens, Cue-cumber now restarts your dance's loop after about 2.5 seconds, only on your screen, which should bring both back. You then hear that song a few seconds behind your audience. This isn't confirmed in game yet: if a song stays silent for you, or you see your dance restart, save your logs in Settings, Help and send them.\n\nStop\n- An effect, like the DJ stand, could stay on your character after Stop. Cue-cumber now ends the dance first and redraws you half a second later, so its effects should get the game's signal to stop. This isn't confirmed in game yet either.\n- Stop now turns the song off after a zone change, after logging out, or when a song ended with the window closed. If a song is still on while nothing plays, a Stop button shows at the left of the play buttons.\n- A song no longer starts by itself when you log back in, or later after you closed the window.\n- The Bow no longer runs when Stop didn't go through.\n\nDuring a set\n- Jumping in a song and the scrolling title no longer make the game stutter. A song may start up to half a second later while its title is drawn.\n- Jumping past the real end of a song now lands 1 second before it instead of failing.\n- Removing, moving or sorting songs you already played no longer undoes their dances and VFX.\n- The queue no longer sorts itself again when you reopen the window.\n- Auto mix works again once the set has ended, and leaves songs you already played alone.\n\nEffects\n- Uninstall keeps hidden menus you changed and lists them, and works even if you deleted the effect in Penumbra.\n- After you reinstall the DJ mod, effects that came with it no longer offer Uninstall.\n- An effect you try can be stopped after a redraw.\n- Add waits until Cue-cumber has recognised your DJ mod's version.\n\nOther fixes\n- Open settings always opens Settings, and no longer closes it.\n- The first click on a dance that allows several choices adds it instead of replacing the others.\n- Filter compatible no longer hides the song you clicked when it has no key or BPM.\n- Keys in lowercase, like [8a], and tags in any order are read from song names.",
-    "TestingAssemblyVersion": "2612.451.0.0"
+    "TestingAssemblyVersion": "2612.458.0.0"
   }
 ]
