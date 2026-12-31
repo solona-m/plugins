@@ -26,6 +26,12 @@ CUE_ROW = "PicklesPlayback|solona-m/PicklesPlayback|PicklesPlayback.json|cue-cum
 CUE_LINK = re.compile(r"^https://dl\.solona\.info/cue-cumber/(v[0-9][0-9.]{0,30}|testing-[0-9]+)/latest\.zip$")
 CUE_STABLE_LINK = re.compile(r"^https://dl\.solona\.info/cue-cumber/v[0-9][0-9.]{0,30}/latest\.zip$")
 
+# Hebe, listed stable for everyone from its first release (the owner's decision, solona-m/hebe docs/adr/0001).
+HEBE_ICON = "https://dl.solona.info/hebe/icon.png"
+HEBE_ROW = "Hebe|solona-m/hebe|Hebe.json|hebe/|" + HEBE_ICON
+HEBE_LINK = re.compile(r"^https://dl\.solona\.info/hebe/(v[0-9][0-9.]{0,30}|testing-[0-9]+)/latest\.zip$")
+HEBE_STABLE_LINK = re.compile(r"^https://dl\.solona\.info/hebe/v[0-9][0-9.]{0,30}/latest\.zip$")
+
 
 def load_text():
     return REPO_JSON.read_bytes().decode("utf-8")
@@ -174,6 +180,28 @@ class ListingTests(unittest.TestCase):
     def test_cue_cumber_testing_link_is_a_cue_cumber_link(self):
         # With no testing release the sync drops TestingAssemblyVersion and leaves this link, the stable one.
         self.assertRegex(cue_cumber()["DownloadLinkTesting"], CUE_LINK)
+
+    def test_hebe_row_and_entry(self):
+        # As for Cue-cumber: the sync merges the manifest over the entry, and with no testing release it leaves the
+        # testing link as it is, the stable one.
+        self.assertIn(HEBE_ROW, plugin_rows())
+        e = next(e for e in load_entries() if e.get("InternalName") == "Hebe")
+        expected = {
+            "Author": "Solona",
+            "Name": "Hebe",
+            "ApplicableVersion": "any",
+            "DalamudApiLevel": 15,
+            "TestingDalamudApiLevel": 15,
+            "IsHide": False,
+            "IsTestingExclusive": False,
+            "RepoUrl": "https://github.com/solona-m/hebe",
+            "IconUrl": HEBE_ICON,
+        }
+        for key, value in expected.items():
+            self.assertEqual(e.get(key), value, key)
+        for key in ("DownloadLinkInstall", "DownloadLinkUpdate"):
+            self.assertRegex(e[key], HEBE_STABLE_LINK, key)
+        self.assertRegex(e["DownloadLinkTesting"], HEBE_LINK)
 
     # [EDGE-plugin-release-19] [EDGE-cue-cumber-main-channel-18]
     def test_repo_json_keeps_the_jq_format(self):

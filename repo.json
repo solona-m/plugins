@@ -153,5 +153,40 @@
     "IconUrl": "https://dl.solona.info/cue-cumber/icon.png",
     "Changelog": "Cue-cumber build 35\n\nDances & VFX\n- v6 Booth, v6 Wing Height, v6 Wing Depth and v6 Wing Scale can be picked in the VFX tab again. With DJ mod V6.588 they had moved to the Dance tab.\n- If another mod's dance menu now shows under VFX, set it back to Dance in Settings, Dances & VFX.\n\nAuto mix\n- Fewer songs in the same key in a row. After two, it moves to a compatible key when another good match is left. Songs already played count too.\n- Pick the energy shape with the new arrow beside Auto mix. Your choice is saved.\n  - Mountain (the default): builds to a peak, then eases off.\n  - Explosive start: opens at the top and eases down.\n  - Big finish: saves the highest energy for the end.\n  - Waves: rises and falls about every 6 to 8 songs. Needs at least 12 songs with energy.\n\nHeadphone mode\n- Each queued song now has a headphones button at its start. It plays the song just for you. The triangle at the row's end still performs it to everyone.\n\nStop\n- The On Stop emote now runs as soon as you press Stop or the queue runs out, instead of about a second and a half later. This should fix the DJ stand staying on for people synced to you. The redraw may cut the emote short on your own screen.\n\nDJ mod updates\n- Updating to DJ mod V6.588 is a much smaller and faster download: about 270 MB instead of 1.1 GB if you're coming from V6.587.\n- If the download site is too busy, Cue-cumber waits and tries again instead of stopping the update.\n- Uninstalling an effect is fast again with V6.588.\n\nOther fixes\n- Songs with names like \"P.I.M.P.\" no longer make your sync plugin refuse your data over URLs in Honorific titles. The title shows as PIMP.\n- The queue's total and time left now count the autoplay delay between songs.",
     "TestingAssemblyVersion": "2612.496.0.0"
+  },
+  {
+    "Author": "Solona",
+    "Name": "Hebe",
+    "InternalName": "Hebe",
+    "AssemblyVersion": "2612.23.0.0",
+    "Description": "Finds the mods from solona.art you already have in Penumbra and updates them for you, keeping your options in every collection. Everything shows inside Penumbra: a picture and a line on the mod's page and a section in Penumbra's Settings.\n\nAn update replaces the mod's whole folder, so changes you made to its files are lost. Mods managed by Heliosphere are left alone.\n\nRequires Penumbra.",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "penumbra",
+      "mods",
+      "update",
+      "solona"
+    ],
+    "CategoryTags": [
+      "utility"
+    ],
+    "DalamudApiLevel": 15,
+    "TestingDalamudApiLevel": 15,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://dl.solona.info/hebe/v2612.23.0.0/latest.zip",
+    "DownloadLinkTesting": "https://dl.solona.info/hebe/v2612.23.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://dl.solona.info/hebe/v2612.23.0.0/latest.zip",
+    "DownloadCount": 0,
+    "LastUpdate": 1798678193,
+    "RepoUrl": "https://github.com/solona-m/hebe",
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Keeps your solona.art mods up to date",
+    "Changelog": "Hebe's first release.\n\n- Finds the mods from solona.art you already have in Penumbra and updates them for you, keeping your options in every collection.\n- Shows each mod's picture from solona.art on its page in Penumbra.\n- Choose Automatic, Notify only or Never, for all mods in Penumbra's Settings or for one on its page.\n- An update replaces the mod's whole folder: changes you made to its files are lost, and there is no backup.\n- Mods managed by Heliosphere are left alone.",
+    "AcceptsFeedback": true,
+    "IconUrl": "https://dl.solona.info/hebe/icon.png"
   }
 ]
